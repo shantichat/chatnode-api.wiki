@@ -1,6 +1,6 @@
 Your own ideal messenger. For free.
 
-Small core functions + extensions for everything (both on client and servers).
+Tiny core + extensions for everything (both on client and servers).
 
 Out of the box:
  - server and clients;
